@@ -11,8 +11,8 @@ class BleScanner {
 
   final BleParser _parser = BleParser();
 
-  /// Safety timeout: stop scanning after 1 minutes if no tap action is performed
-  static const Duration safetyTimeout = Duration(minutes: 1);
+  /// Safety timeout: stop scanning after 5 minutes if no tap action is performed
+  static const Duration safetyTimeout = Duration(minutes: 5);
 
   /// Starts a scan that only return back taskit devices
   Future<void> startScan() {

@@ -101,13 +101,11 @@ void main() {
     });
   });
 
-  group('Unknown unit', () {
-    test('returns an empty label for an unknown unit ID', () {
-      final copy = [...rtdBytes];
-      copy[3] = 0x99;
+  test('returns an empty label for an unknown unit ID', () {
+    final copy = [...rtdBytes];
+    copy[3] = 0x99;
 
-      final frame = parser.parse(copy);
-      expect(frame!.unitLabel, ' ');
-    });
+    final frame = parser.parse(copy);
+    expect(frame!.unitLabel, isEmpty);
   });
 }

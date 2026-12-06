@@ -25,16 +25,16 @@ class DeviceTile extends StatelessWidget {
       onTap: onTap,
       title: Text(
         device.displayName,
-        style: const TextStyle(fontSize: 12),
+        style: const TextStyle(fontSize: 15),
         overflow: TextOverflow.ellipsis,
       ),
       subtitle: Text(
         '$valueText ${frame.unitLabel}',
-        style: const TextStyle(fontSize: 11, color: Colors.lightBlueAccent),
+        style: const TextStyle(fontSize: 15, color: Colors.lightBlueAccent),
       ),
       trailing: Text(
         '${device.rssi} dBm',
-        style: const TextStyle(fontSize: 10),
+        style: const TextStyle(fontSize: 12),
       ),
     );
   }

@@ -57,10 +57,7 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
           children: [
             _InfoRow(label: 'Hersteller', value: BleScanner.manufacturerName),
             _InfoRow(label: 'MAC Adresse', value: frame.macAddress),
-            _InfoRow(
-              label: 'Tx Power',
-              value: _device.txPowerLevel != null ? '${_device.txPowerLevel} dBm' : '—',
-            ),
+            const SizedBox(height: 20),
           ],
         ),
       ),
@@ -87,24 +84,25 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
+                  const SizedBox(height: 10),
                   Text(
                     _device.displayName,
-                    style: const TextStyle(fontSize: 20),
+                    style: const TextStyle(fontSize: 25),
                     overflow: TextOverflow.ellipsis,
                     textAlign: TextAlign.center,
                   ),
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 5),
                   Text(
                     '$valueText ${frame.unitLabel}',
                     style: const TextStyle(
-                      fontSize: 40,
+                      fontSize: 45,
                       color: Colors.lightBlueAccent,
                       fontWeight: FontWeight.bold,
                     ),
                     textAlign: TextAlign.center,
                   ),
-                  const SizedBox(height: 10),
-                  _InfoRow(label: 'RSSI', value: '${_device.rssi} dBm'),
+                  const SizedBox(height: 15),
+                  _InfoRow(label: 'RSSI', value: '${_device.rssi} dBm',fontSize:15),
                 ],
               ),
             ),
@@ -143,10 +141,12 @@ class _DeviceDetailScreenState extends State<DeviceDetailScreen> {
 class _InfoRow extends StatelessWidget {
   final String label;
   final String value;
+  final double fontSize;
 
   const _InfoRow({
     required this.label,
     required this.value,
+    this.fontSize=11,
   });
 
   @override
@@ -159,15 +159,15 @@ class _InfoRow extends StatelessWidget {
           children: [
             TextSpan(
               text: '$label: ',
-              style: const TextStyle(
-                fontSize: 11,
+              style: TextStyle(
+                fontSize: fontSize,
                 color: Colors.white,
               ),
             ),
             TextSpan(
               text: value,
-              style: const TextStyle(
-                fontSize: 11,
+              style: TextStyle(
+                fontSize:fontSize,
                 color: Colors.grey,
               ),
             ),
