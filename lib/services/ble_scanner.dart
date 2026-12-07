@@ -11,14 +11,14 @@ class BleScanner {
 
   final BleParser _parser = BleParser();
 
-  /// Safety timeout: stop scanning after 5 minutes if no tap action is performed
-  static const Duration safetyTimeout = Duration(minutes: 5);
+
 
   /// Starts a scan that only return back taskit devices
   Future<void> startScan() {
     return FlutterBluePlus.startScan(
       withMsd: [MsdFilter(taskitCompanyId)],
-      timeout: safetyTimeout,
+      continuousUpdates: true,
+      continuousDivisor: 1,
     );
   }
 
