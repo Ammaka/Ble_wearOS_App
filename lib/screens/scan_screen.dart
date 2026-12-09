@@ -65,7 +65,7 @@ class _ScanScreenState extends State<ScanScreen> {
       if (!mounted) return;
 
       if (state != BluetoothAdapterState.on) {
-        setState(() => _error = 'Bluetooth ist aus ($state)');
+        setState(() => _error = 'Bluetooth ist aus');
         return;
       }
 
@@ -182,6 +182,7 @@ class _ScanScreenState extends State<ScanScreen> {
                     child: Switch(
                       value: _isAutoMode,
                       activeColor: Colors.lightBlueAccent,
+                      inactiveThumbColor: Colors.lightBlueAccent,
                       onChanged: (value) {
                         setState(() {
                           _isAutoMode = value;
