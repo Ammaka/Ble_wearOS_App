@@ -1,3 +1,4 @@
 build/** linguist-generated
 coverage/** linguist-generated
 doc/** linguist-documentation
+*.html linguist-detectable=false
