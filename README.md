@@ -1,13 +1,10 @@
+
 # BLE Sensor Watch App
 
 A Wear OS smartwatch app built with Flutter that finds taskit BLE sensor modules nearby and shows their live measurements right on your wrist. No phone and no pairing needed.
 
 <p align="center">
-  <img src="docs/screenshots/modulliste.png" width="220" alt="Module list">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/detailansicht.png" width="220" alt="Detail view">
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/geraeteinfo.png" width="220" alt="Device info">
+ <img width="2560" height="800" alt="A7_Screenshots_nebeneinander" src="https://github.com/user-attachments/assets/cdf972e3-b771-4ce1-a6a7-3dac13f6f14a" />
 </p>
 
 ## Why
